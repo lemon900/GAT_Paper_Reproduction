@@ -1,0 +1,2 @@
+model,attention_mode,tag,seed,best_epoch,epochs_run,hidden,heads,parameters,feat_dropout,attn_dropout,lr,weight_decay,test_loss,test_acc,test_f1
+gat,learned,attndrop03,42,296,300,8,8,92373,0.6,0.3,0.005,0.0005,0.6504259705543518,0.831,0.8199375626786203

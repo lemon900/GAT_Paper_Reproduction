@@ -1,0 +1,2 @@
+model,tag,seed,best_epoch,epochs_run,hidden,heads,parameters,feat_dropout,attn_dropout,lr,weight_decay,test_loss,test_acc,test_f1
+gat,heads4,42,280,300,16,4,92373,0.6,0.6,0.005,0.0005,0.7213633060455322,0.838,0.8262358699398814

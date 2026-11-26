@@ -1,0 +1,2 @@
+seed,best_epoch,hidden,heads,feat_dropout,attn_dropout,lr,weight_decay,test_loss,test_acc,test_f1
+42,296,8,8,0.6,0.6,0.005,0.0005,0.7163197994232178,0.831,0.8206179683982981

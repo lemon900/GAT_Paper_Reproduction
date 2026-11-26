@@ -1,0 +1,15 @@
+﻿experiment,model,seed,tag,test_acc,test_f1,test_loss,best_epoch,parameters,source_file
+AttnDrop=0.0,GAT,42,attndrop0,0.824,0.8099039682004274,0.6591288447380066,295,92373.0,gat_summary_seed42_attndrop0.csv
+AttnDrop=0.3,GAT,42,attndrop03,0.831,0.8199375626786203,0.6504259705543518,296,92373.0,gat_summary_seed42_attndrop03.csv
+GAT,GAT,42,,0.831,0.8206179683982981,0.7163197994232178,296,,gat_summary_seed42.csv
+GAT,GAT,123,baseline,0.827,0.8145286913630552,0.7034164071083069,277,92373.0,gat_summary_seed123_baseline.csv
+GAT,GAT,2024,baseline,0.832,0.8207940461270453,0.7071734666824341,284,92373.0,gat_summary_seed2024_baseline.csv
+GCN,GCN,42,,0.82,0.8111245728270148,0.692000687122345,295,,gcn_summary_seed42.csv
+GCN,GCN,123,baseline,0.824,0.8151534465611832,0.68759685754776,299,92231.0,gcn_summary_seed123_baseline.csv
+GCN,GCN,2024,baseline,0.817,0.8063301980837168,0.6887816786766052,294,92231.0,gcn_summary_seed2024_baseline.csv
+Heads=1,GAT,42,heads1,0.825,0.8091502135981656,0.8194575905799866,282,92373.0,gat_summary_seed42_heads1.csv
+Heads=2,GAT,42,heads2,0.834,0.8209250447927502,0.7449040412902832,279,92373.0,gat_summary_seed42_heads2.csv
+Heads=4,GAT,42,heads4,0.838,0.8262358699398814,0.7213633060455322,280,92373.0,gat_summary_seed42_heads4.csv
+Uniform-GAT,GAT,42,uniform_heads8,0.829,0.8189965299416199,0.7095503211021423,299,92231.0,gat_summary_seed42_uniform_heads8.csv
+Uniform-GAT,GAT,123,uniform_heads8,0.826,0.8150215757240012,0.7063078880310059,283,92231.0,gat_summary_seed123_uniform_heads8.csv
+Uniform-GAT,GAT,2024,uniform_heads8,0.821,0.8103177306882413,0.6998904347419739,291,92231.0,gat_summary_seed2024_uniform_heads8.csv

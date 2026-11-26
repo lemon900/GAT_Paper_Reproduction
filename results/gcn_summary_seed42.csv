@@ -1,0 +1,2 @@
+model,seed,best_epoch,hidden,heads,feat_dropout,attn_dropout,lr,weight_decay,test_loss,test_acc,test_f1
+gcn,42,295,8,8,0.6,0.6,0.005,0.0005,0.692000687122345,0.82,0.8111245728270148
